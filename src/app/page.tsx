@@ -274,7 +274,7 @@ export default function ShiTownVoicePostcardPage() {
         if (parsedStep >= 3) {
           setHasMixedAudio(true);
           setPhotoFileName("harbor-afternoon.jpg");
-          setPhotoDataUrl("/sample-postcard-photo.svg");
+          setPhotoDataUrl("/sample-postcard-photo.jpg");
         }
         if (parsedStep >= 4) setHasGeneratedQr(true);
       }

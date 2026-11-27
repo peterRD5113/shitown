@@ -36,7 +36,7 @@ const DEFAULT_SAMPLE_RECORD: KeepsakeRecord = {
   durationSeconds: 14,
   createdAt: "2026.11.05",
   audioUrl: null,
-  photoDataUrl: "/sample-postcard-photo.svg",
+  photoDataUrl: "/sample-postcard-photo.jpg",
 };
 
 declare global {
@@ -162,7 +162,7 @@ export async function POST(req: NextRequest) {
       (rawPhotoDataUrl.startsWith("data:image/") ||
         rawPhotoDataUrl.startsWith("/"))
         ? rawPhotoDataUrl
-        : "/sample-postcard-photo.svg";
+        : "/sample-postcard-photo.jpg";
 
     const shortCode = Math.random().toString(36).substring(2, 7);
     const id = `shitown-${shortCode}`;

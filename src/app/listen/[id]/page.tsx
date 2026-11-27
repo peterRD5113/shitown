@@ -104,8 +104,11 @@ export default function ListenShiTownPostcardPage() {
         if (res.ok) {
           const data: KeepsakeRecord = await res.json();
           if (cancelled) return;
-          if (!data.photoDataUrl) {
-            data.photoDataUrl = "/sample-postcard-photo.svg";
+          if (
+            !data.photoDataUrl ||
+            data.photoDataUrl === "/sample-postcard-photo.svg"
+          ) {
+            data.photoDataUrl = "/sample-postcard-photo.jpg";
           }
           setRecord(data);
 
